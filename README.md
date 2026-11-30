@@ -1,6 +1,6 @@
 # gen-model
 
-生成模型学习项目：每个模型一个文件夹，用 PyTorch 从零实现，代码里写了详细的中文注释，方便对照着学。
+生成模型学习项目：用 PyTorch 从零实现，代码里写了详细的中文注释，方便对照着学。
 
 配套笔记（原理推导）：[VAE 从零开始](https://icnm1n4zuu9q.feishu.cn/wiki/RKMjwCN1ziqRbXke8oOcqSvcnBh)
 
