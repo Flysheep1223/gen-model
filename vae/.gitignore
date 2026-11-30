@@ -1,0 +1,13 @@
+# Python 虚拟环境
+.venv/
+
+# 数据集和训练输出（体积大，不入库；用 README 里的命令可以重新生成）
+data/
+outputs/
+
+# 缓存
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.DS_Store
